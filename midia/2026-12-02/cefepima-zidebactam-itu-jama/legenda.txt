@@ -1,0 +1,28 @@
+Um antibiótico novo contra o meropeném na ITU complicada: no ensaio de fase 3 publicado no JAMA, a cefepima-zidebactam teve 89% de sucesso, contra 68,4%.
+
+Estudo em 1 minuto: ensaio randomizado, duplo-cego, de não inferioridade, em 44 centros de 9 países, de agosto de 2022 a novembro de 2024, publicado online em 30/11. Incluiu adultos internados com ITU complicada ou pielonefrite aguda que precisavam de antibiótico IV. Randomização 2:1: cefepima-zidebactam 3 g IV de 8/8 h (353) ou meropeném 1 g IV de 8/8 h (177), por 7 a 10 dias. Idade mediana de 69 anos.
+
+Desfecho principal: sucesso global (cura clínica mais erradicação microbiológica) no teste de cura, 17 ± 3 dias após a randomização. Margem de não inferioridade: −15 pontos percentuais.
+
+Resultados (população de eficácia, 417 pacientes):
+→ sucesso global: 89,0% vs 68,4%; diferença de 20,6 pontos (IC 95% 12,3 a 29,5)
+→ cura clínica: 96,8% vs 94,9%
+→ erradicação microbiológica: 91,1% vs 70,6%
+→ eventos adversos: 31,8% vs 28,2%
+
+Limitações:
+→ a vantagem vem quase toda da erradicação microbiológica; a cura clínica foi parecida
+→ margem de 15 pontos, maior que os 10 sugeridos pelo FDA, como aponta o editorial
+→ o editorial também lembra que esse tipo de ensaio não mede se a cura se mantém depois do teste de cura
+→ a análise principal incluiu 417 dos 530 randomizados
+→ o resumo não traz os resultados por perfil de resistência
+
+O primeiro autor é Pencho P. Genov, do Hospital Universitário Kanev, em Ruse (Bulgária).
+
+No seu hospital, o carbapenêmico ainda é a primeira escolha na pielonefrite grave? Conte nos comentários.
+
+Link na bio.
+
+Fotos: NIAID (Wikimedia Commons, CC BY 2.0), Klebsiella pneumoniae e E. coli em microscopia eletrônica; Chiara Marraccini (Wikimedia Commons, CC BY 4.0); Pexels. Imagens ilustrativas.
+
+#oprontuario #infectologia #antibioticos #itu #resistenciaantimicrobiana #jama #estudoem1minuto #medicina

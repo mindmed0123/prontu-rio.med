@@ -1,0 +1,26 @@
+Mamografia normal, mas a IA diz "alto risco": vale fazer ressonância? Num ensaio randomizado publicado no Lancet, a RM suplementar reduziu as falhas de detecção precoce.
+
+Estudo em 1 minuto: o ScreenTrustMRI, publicado online em 30/11, é um ensaio randomizado pragmático feito no Karolinska University Hospital, dentro do rastreamento mamográfico da Suécia. De abril de 2021 a abril de 2023, 59.810 mulheres de 40 a 74 anos com mamografia negativa passaram por uma IA que estima risco pela imagem (AISmartDensity).
+
+Os números:
+→ 4.555 (7,6%) foram classificadas como alto risco; 4.103 foram convidadas
+→ 1.315 aceitaram e foram sorteadas: 663 para RM suplementar (559, 84%, fizeram o exame) e 652 para só mamografia
+→ desfecho principal em 27 meses, a "falha de detecção precoce": câncer de intervalo, invasivo maior que 15 mm ou com linfonodo positivo
+→ 4,8 por 1.000 com RM (IC 95% 1,0 a 13,9) e 26,1 por 1.000 sem RM (IC 95% 15,3 a 41,4)
+→ diferença absoluta de −21,3 por 1.000 (IC 95% −34,9 a −7,7; P=0,0021), cerca de 1 falha evitada a cada 47 mulheres sorteadas para a RM
+
+Limitações:
+→ centro único
+→ só 32% das convidadas aceitaram participar
+→ o desfecho é substituto: ainda não há dado de mortalidade por câncer de mama
+→ o resumo não traz biópsias, falsos positivos nem custo
+
+A primeira autora é Mattie Salim, do Karolinska Institutet. O estudo foi financiado pela Sociedade Sueca do Câncer, pela Swedish Breast Cancer Society, pela Region Stockholm e pelo MedTechLabs.
+
+Você pediria RM para uma paciente com mamografia normal apontada como alto risco por IA? Conte nos comentários.
+
+Link na bio.
+
+Fotos: Navy Medicine (Flickr, domínio público), mamografia e equipe de radiologia; Joyce Kaes (Flickr, CC BY 2.0), aparelho de RM; Pexels. Imagens ilustrativas; o estudo foi feito na Suécia.
+
+#oprontuario #cancerdemama #mastologia #radiologia #inteligenciaartificial #lancet #estudoem1minuto #medicina

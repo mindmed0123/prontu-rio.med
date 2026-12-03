@@ -1,0 +1,7 @@
+# Fontes · Hospital Belo Horizonte: risco de falência
+
+- Estado de Minas, "Funcionários sofrem as consequências do risco de falência de hospital de BH", Bruno Luis Barros, 02/12/2026 21h53 (atualizado 22h01). https://www.em.com.br/gerais/2026/12/7548319-funcionarios-sofrem-as-consequencias-do-risco-de-falencia-de-hospital-de-bh.html
+  Conferido: pedido de RJ em 20/11/2024 (Grupo Gestho), deferido em fev/2025; plano de ~R$ 100 milhões em 12 anos com carência de 36 meses, rejeitado pelos credores em 30/09/2026; dívidas tributárias com a União "superiores a R$ 400 milhões"; ESB.Corp anunciou compra de cotas; gestão atual há pouco mais de um mês; 1ª parcela do 13º não quitada até 30/11 (relatos ao sindicato); proposta de demissão de mais de 100 trabalhadores com parcelamento das rescisórias, rejeitada; frase de Joaquim Gomes (vice-presidente do sindicato dos empregados em estabelecimentos de saúde de BH); nota do hospital ("um dos momentos mais delicados de sua trajetória", "evitar a falência", "qualquer data será comunicada quando houver confirmação"); reunião com a Superintendência Regional do Trabalho em 09/12/2026, 11h; "não há greve decretada".
+  Não confirmado/omitido: número do processo e vara; número de médicos; relato de ex-funcionária sobre demissão após mobilização (fonte única, pessoa identificável).
+
+Fotos: Pexels 3279197 (capa, profissional cansado), 5049242 (leitos, slide 1), 5699456 (prancheta, slide 2), 7723510 (prancheta e estetoscópio, slide 3). Ilustrativas; não são do hospital.

@@ -1,0 +1,7 @@
+# Fontes · ROCKet: cetamina perioperatória e dor crônica pós-cirúrgica (Lancet, 03/12/2026)
+
+- Peyton PJ, Leslie K, Story DA, et al.; ROCKet Trial Investigators; ANZCA Clinical Trials Network. Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial. Lancet. Publicado online em 03/12/2026. doi:10.1016/S0140-6736(26)01764-2. PMID 43132082. https://doi.org/10.1016/S0140-6736(26)01764-2
+  Conferido no resumo (PubMed): 36 hospitais (Austrália, Nova Zelândia, Hong Kong); 18–85 anos; cirurgias elegíveis; 0,5 mg/kg + 0,125 mg/kg/h por até 72 h; 4.884 randomizados (19/12/2017 a 05/03/2025), 4.831 operados, 4.692 com desfecho; 22,6% vs 24,6% (RR 0,91; IC 95,1% 0,83–1,01; p=0,074); moderada/grave 14,9% vs 16,4% (RR 0,91; 0,80–1,03); psicomiméticos 28,0% vs 13,0% (RR 2,15; 1,90–2,43); suspensão 17,0% vs 7,6%; sem diferença em complicações; meta de redução relativa de 25%; 76,2% brancos; conflito de interesse de SAS (consultoria iX Biopharma, wafer sublingual de cetamina, até ago/2025).
+- Editorial no mesmo número: "Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial". doi:10.1016/S0140-6736(26)01920-3 (não aberto).
+
+Fotos: Wikimedia Commons "Laparoscopic operating theatre.jpg" (CC BY-SA 3.0, capa); Pexels 8460100 (slide 1); Wikimedia Commons "Ketamine Vials.jpg" (CC0, slide 2; rótulos conferidos: Ketamine injection); Pexels 5049242 (slide 3). Ilustrativas.

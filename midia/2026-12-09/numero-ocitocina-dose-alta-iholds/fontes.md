@@ -1,0 +1,4 @@
+# Fontes · iHOLDs: ocitocina em dose alta vs padrão na indução (Lancet, 03/12/2026)
+
+- Parry-Smith W, Elsmore A, Summers H, et al.; iHOLDs Collaborative Group. High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial. Lancet. Publicado online em 03/12/2026. doi:10.1016/S0140-6736(26)02024-6. PMID 43132083. https://doi.org/10.1016/S0140-6736(26)02024-6
+  Conferido no resumo (PubMed): 16 maternidades (Inglaterra, Escócia, País de Gales); nulíparas em indução, após rotura de membranas, precisando de ocitocina; alta 4→64 mU/min vs padrão 2→32 mU/min; 976 randomizadas (489 vs 487), 31/05/2022 a 07/09/2025; interrompido por futilidade a pedido do DMC; cesárea 218 (45%) vs 193 (40%), RR ajustado 1,14 (IC 95% 0,99–1,32), p=0,078; taquissistolia 43% vs 35%, RR 1,21 (1,03–1,41); SAE 28 (6%) vs 18 (4%); 87% brancas; conclusão: não apoia dose alta.

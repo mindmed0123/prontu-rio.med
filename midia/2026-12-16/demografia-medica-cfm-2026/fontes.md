@@ -1,0 +1,8 @@
+# Fontes · Demografia Médica CFM 2026 (divulgada em 15/12/2026)
+
+- CFM, "53% dos médicos são especialistas e desigualdades marcam a distribuição no Brasil". https://portal.cfm.org.br/noticias/53-dos-medicos-sao-especialistas-e-desigualdades-marcam-a-distribuicao-no-brasil/
+  Conferido: 607 mil médicos; 324 mil com RQE (53%); Sudeste 51%, Sul e NE 18%, CO 9%, Norte 4%; proporção de especialistas por região (Sul 61, CO 56, SE 53, NE 49, N 43); DF 67%, RS 66%, AC 37%, RO 40%, TO 40%; densidade 2,85 / 3,51 / 1,58; 57% dos especialistas e 46% dos generalistas nas capitais; RR 100% (96% generalistas), AP 94%/89%, AM 98%/91%, SE 94%/84%; NE 67% nas capitais; RJ 63%; Sul 63% no interior; SC 24% em Florianópolis; mulheres 54% dos generalistas, homens 52% dos especialistas; urologia 97%, ortopedia 92%, angiologia 81% homens; dermato 81%, pediatria 76%, endócrino 72% mulheres; idade média 49; patologia clínica 64,5; homeopatia 63,6; emergência 39; MFC 40,5; 1,6 vínculo; cirurgia oncológica 3,2; até 14 vínculos; citação de Hiran Gallo; metodologia (registro ativo em fev/2025, exclui > 80 anos e cadastros inconsistentes).
+- Data de divulgação (terça, 15/12): CNN Brasil, 15/12/2026 https://cnnbrasil.com.br/saude/norte-concentra-apenas-4-dos-medicos-especialistas-do-pais-aponta-cfm e O Tempo, 15/12/2026 https://otempo.com.br/brasil/2026/12/15/minas-tem-67-dos-medicos-atuando-no-interior-maior-proporcao-do-sudeste
+- ATENÇÃO: O Tempo diz "90% dos profissionais em Aracaju"; usamos o dado do CFM (94% dos especialistas).
+
+Fotos (Pexels, licença Pexels, ilustrativas): capa 5452201; slide 1 6129049; slide 2 5215024; slide 3 8460157. Não havia foto livre em alta resolução do presidente do CFM (o Flickr do CFM só libera 1024 px).

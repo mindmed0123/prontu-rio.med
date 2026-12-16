@@ -1,0 +1,27 @@
+{
+ "modelo": "C",
+ "scenes": [
+  {
+   "kicker": "Estudo em 1 minuto",
+   "h": "Hipercalemia no PS: <i>dois</i> remédios ou um?",
+   "t": "Ensaio randomizado com 410 adultos em 13 prontos-socorros da França.",
+   "foot": "JAMA Internal Medicine · 14/12/2026"
+  },
+  {
+   "kicker": "Resultado",
+   "h": "Queda de <i>1,3</i> mEq/L com os dois juntos",
+   "t": "Contra 1,1 com insulina-glicose e 0,8 com salbutamol nebulizado, em 60 minutos.",
+   "foot": "JAMA Internal Medicine · 14/12/2026"
+  },
+  {
+   "kicker": "Ressalva",
+   "h": "Vantagem de só <i>0,22</i> sobre a insulina sozinha",
+   "t": "Estudo aberto, com desfecho laboratorial: não mediu arritmia nem morte.",
+   "foot": "JAMA Internal Medicine · 14/12/2026"
+  }
+ ],
+ "end": {
+  "t": "No seu PS,<br>já usam<br>os <b>dois</b>?",
+  "cta": "Conte nos comentários"
+ }
+}

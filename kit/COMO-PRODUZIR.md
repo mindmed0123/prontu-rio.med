@@ -67,6 +67,20 @@ Horários de publicação: 07h, 10h, 12h, 17h e 20h. Distribua os 5 posts nesses
 5. Converta para JPEG qualidade 95 (`subsampling=0`), menos de 8 MB cada, salve em `midia/AAAA-MM-DD/<slug>/01-capa.jpg` etc., junto com `legenda.txt` e `fontes.md`. Faça commit e push.
 6. Confirme que cada URL raw responde `200 image/jpeg`.
 
+## Reels: 3 modelos fixos, em rodízio
+
+Cada reel sai num de três modelos fixos, todos em 1080x1920 e renderizados com `node kit/reel/render-reel.js <html> <saida.mp4> 30`. Os modelos se intercalam na ordem A → B → C → A…, seguindo a ordem dos horários do dia, e o rodízio continua de um dia para o outro: veja em `kit/reel/rodizio.md` qual foi o modelo do último reel e comece pelo seguinte; depois de produzir, atualize o arquivo. Nunca use o mesmo modelo em dois reels seguidos.
+
+| Modelo | Visual | Gerador | Exemplo | Melhor para |
+| --- | --- | --- | --- | --- |
+| A · Painel de dados | Fundo liso tinta/papel, contadores e barras animadas | `python3 kit/reel/gen-reel.py cfg.json saida.html` | `kit/reel/exemplos/modelo-a/` | Números fortes, comparações |
+| B · Foto e manchete | Foto em tela cheia com zoom lento, selo verde e manchete em blocos; fecho em fundo verde | `python3 kit/reel/gen-reel-bc.py cfg.json saida.html` com `"modelo":"B"` | `kit/reel/exemplos/modelo-b/` | Notícia, política, temas com rosto ou cena |
+| C · Editorial tipográfico | Papel, barra de progresso de story, índice 01/02/03 gigante em itálico, manchete em serifa palavra a palavra | `python3 kit/reel/gen-reel-bc.py cfg.json saida.html` com `"modelo":"C"` | `kit/reel/exemplos/modelo-c/` | Estudo em 1 minuto, explicação passo a passo |
+
+- Modelo B: fotos com as mesmas regras de licença; o gerador imprime `scale`, que precisa ser ≤ 1 (do Pexels, baixe com `?h=2400` as fotos horizontais). Manchete em até 3 linhas, separadas por `|`.
+- Modelo C: 3 cenas; uma palavra em `<i>` por manchete, no máximo.
+- Salve como `midia/AAAA-MM-DD/<slug>/reel.mp4` + `legenda-reel.txt`. Para publicar, use a URL do jsDelivr, que serve `video/mp4`: `https://cdn.jsdelivr.net/gh/mindmed0123/prontu-rio.med@main/<caminho>`.
+
 ## Aprovação no chat (sem ClickUp)
 
 O ClickUp não é mais usado. A aprovação acontece no chat da própria tarefa de produção.

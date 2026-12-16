@@ -1,0 +1,41 @@
+{
+ "modelo": "B",
+ "scenes": [
+  {
+   "img": "IMAGENS/px3279197.jpg",
+   "fx": 0.5,
+   "fy": 0.3,
+   "kicker": "Sexta, 18/12",
+   "h": "Fenam convoca|dia nacional de|greve dos médicos",
+   "foot": "Fenam · 14/12/2026"
+  },
+  {
+   "img": "IMAGENS/hx4021775.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "kicker": "Os motivos",
+   "h": "Terceirização,|pejotização e|plantão mais barato",
+   "foot": "Fenam · dezembro de 2026"
+  },
+  {
+   "img": "IMAGENS/hx5699456.jpg",
+   "fx": 0.55,
+   "fy": 0.5,
+   "kicker": "O outro lado",
+   "h": "Sinmed-MG não adere:|faltou assembleia|e negociação",
+   "foot": "Nota do Sinmed-MG"
+  },
+  {
+   "img": "IMAGENS/hx6129507.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "kicker": "A lei",
+   "h": "Urgência e|emergência têm de|ser mantidas",
+   "foot": "Lei de Greve · Lei 7.783/1989"
+  }
+ ],
+ "end": {
+  "t": "Você vai participar na sexta?",
+  "cta": "Conte nos comentários"
+ }
+}

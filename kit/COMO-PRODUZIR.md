@@ -79,7 +79,16 @@ Cada reel sai num de três modelos fixos, todos em 1080x1920 e renderizados com 
 
 - Modelo B: fotos com as mesmas regras de licença; o gerador imprime `scale`, que precisa ser ≤ 1 (do Pexels, baixe com `?h=2400` as fotos horizontais). Manchete em até 3 linhas, separadas por `|`.
 - Modelo C: 3 cenas; uma palavra em `<i>` por manchete, no máximo.
-- Salve como `midia/AAAA-MM-DD/<slug>/reel.mp4` + `legenda-reel.txt`. Para publicar, use a URL do jsDelivr, que serve `video/mp4`: `https://cdn.jsdelivr.net/gh/mindmed0123/prontu-rio.med@main/<caminho>`.
+- **Todo carrossel do dia ganha um reel**, inclusive o quiz (o reel do quiz faz a pergunta e manda para o carrossel; nunca entrega a resposta).
+- **Música:** 4 faixas fixas, em rodízio próprio 1 → 2 → 3 → 4 → 1… (veja `kit/reel/rodizio.md`), em `kit/reel/musicas/`. Renderize o reel sem som e aplique a música com `sh kit/reel/add-musica.sh <mudo.mp4> kit/reel/musicas/<faixa>.mp3 midia/.../reel.mp4`. A licença é CC BY 4.0 (Kevin MacLeod, incompetech.com): o crédito `Música: "<faixa>", Kevin MacLeod (incompetech.com), licença CC BY 4.0.` é obrigatório na legenda do reel, antes das hashtags. Não use música de terceiros sem licença.
+- Salve como `midia/AAAA-MM-DD/<slug>/reel.mp4` + `legenda-reel.txt` e atualize `kit/reel/rodizio.md` (modelo e música).
+
+## Stories
+
+Todo carrossel e todo reel publicado vai para o story logo depois de publicado.
+- Carrossel: gere a arte 1080x1920 a partir da capa com `node kit/story.js midia/.../01-capa.jpg /tmp/story.png "Novo no feed"` (no quiz, use `01-pergunta.jpg` e o rótulo "Quiz do plantão"), converta para JPEG (`story.jpg` na pasta do post) e publique com `create_story` e `image_url`.
+- Reel: publique o próprio `reel.mp4` com `create_story` e `video_url`.
+- Story não tem legenda e some em 24 horas.
 
 ## Aprovação no chat (sem ClickUp)
 
@@ -95,8 +104,12 @@ O ClickUp não é mais usado. A aprovação acontece no chat da própria tarefa 
 
 ## Publicação
 
-No horário agendado:
+Para cada post aprovado, agende com `send_later` duas publicações: o carrossel no horário dele e o reel 30 minutos depois (07h30, 10h30, 12h30, 17h30, 20h30). Cada publicação é seguida do seu story.
+
+No horário agendado do carrossel:
 1. Leia `midia/AAAA-MM-DD/<slug>/legenda.txt` (do repositório no GitHub) e monte as URLs raw das imagens, na ordem dos nomes de arquivo.
 2. Antes de publicar, confira no Windsor (`get_data`, campos `timestamp` e `media_caption`, `date_preset` `last_1dT`) que o post ainda não está no feed, para nunca publicar duas vezes.
 3. Publique com Windsor `execute_action`: connector `instagram`, account `17841417732167045`, action `create_carousel_post` (ou `create_image_post` para imagem única), params `image_urls` e `caption`.
-4. Se der certo, avise no chat com o media id. Se der erro, mande notificação ao Pedro com o erro. Erro de permissão do Instagram significa reconectar em `onboard.windsor.ai/app/instagram` pela opção "Connect with Facebook instead", o que só o Pedro pode fazer.
+4. Publique o story do carrossel (`create_story` com a URL raw de `story.jpg`).
+5. No horário do reel (30 min depois), confira de novo o feed, publique `reel.mp4` com `create_video_post` (`video_url` = URL raw do GitHub, `caption` = `legenda-reel.txt`, `share_to_feed` true) e em seguida o story com `create_story` e o mesmo `video_url`.
+6. Se der certo, avise no chat com os media ids. Se der erro, mande notificação ao Pedro com o erro. Erro de permissão do Instagram significa reconectar em `onboard.windsor.ai/app/instagram` pela opção "Connect with Facebook instead", o que só o Pedro pode fazer.

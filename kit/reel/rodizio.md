@@ -10,18 +10,16 @@ Ordem fixa: A → B → C → A… O próximo reel usa o modelo seguinte ao últ
 
 Próximo: B
 
-# Rodízio das músicas (CC BY 4.0, Kevin MacLeod, incompetech.com; crédito obrigatório na legenda)
+# Rodízio das músicas (Mixkit Stock Music Free License: uso grátis em redes sociais, sem crédito obrigatório)
 
-Ordem fixa: 1 → 2 → 3 → 4 → 1… Arquivos em `kit/reel/musicas/`. Aplique com `sh kit/reel/add-musica.sh`.
-1. "Investigations"
-2. "Deliberate Thought"
-3. "Wallpaper"
-4. "Inspired"
+Ordem fixa: 01 → 02 → … → 12 → 01… Arquivos em `kit/reel/musicas/`. Aplique com `sh kit/reel/add-musica.sh <mudo.mp4> <faixa.mp3> <saida.mp4>`. Registre aqui cada reel com a faixa usada: no fim de cada ciclo de 12 o Pedro vai escolher as 5 que melhor performam (compare views, alcance e retenção no Windsor).
 
-- 2026-12-16 07h · hipercalemia · música 1
-- 2026-12-16 10h · demografia · música 2
-- 2026-12-16 12h · greve · música 3
-- 2026-12-16 17h30 · dose certa · música 4
-- 2026-12-16 20h30 · quiz hipercalemia · música 1
+01 Lo-Fi 01 (Lily J) · 02 Lo-Fi 02 (Lily J) · 03 Lo-Fi 04 (Lily J) · 04 Smooth Grooves (Ahjay Stelino) · 05 Tech House vibes (Alejandro Magaña) · 06 Hazy After Hours (Alejandro Magaña) · 07 House 02 (Lily J) · 08 Coffee or Tea (Michael Ramir C.) · 09 Cinematic Jazz (Francisco Alvear) · 10 Digital Clouds (Alejandro Magaña) · 11 Better Times are Coming (Alejandro Magaña) · 12 Curiosity (Diego Nava)
 
-Próxima música: 2
+- 2026-12-16 07h30 · hipercalemia · faixa antiga (Investigations, Kevin MacLeod), fora do teste
+- 2026-12-16 10h30 · demografia · faixa antiga (Deliberate Thought), fora do teste
+- 2026-12-16 12h30 · greve · faixa antiga (Wallpaper), fora do teste
+- 2026-12-16 17h30 · aqui-tem-dose-certa-farmacia-popular · 01
+- 2026-12-16 20h30 · quiz-hipercalemia-calcio-ecg · 02
+
+Próxima faixa: 03

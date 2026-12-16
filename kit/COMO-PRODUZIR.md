@@ -80,7 +80,7 @@ Cada reel sai num de três modelos fixos, todos em 1080x1920 e renderizados com 
 - Modelo B: fotos com as mesmas regras de licença; o gerador imprime `scale`, que precisa ser ≤ 1 (do Pexels, baixe com `?h=2400` as fotos horizontais). Manchete em até 3 linhas, separadas por `|`.
 - Modelo C: 3 cenas; uma palavra em `<i>` por manchete, no máximo.
 - **Todo carrossel do dia ganha um reel**, inclusive o quiz (o reel do quiz faz a pergunta e manda para o carrossel; nunca entrega a resposta).
-- **Música:** 4 faixas fixas, em rodízio próprio 1 → 2 → 3 → 4 → 1… (veja `kit/reel/rodizio.md`), em `kit/reel/musicas/`. Renderize o reel sem som e aplique a música com `sh kit/reel/add-musica.sh <mudo.mp4> kit/reel/musicas/<faixa>.mp3 midia/.../reel.mp4`. A licença é CC BY 4.0 (Kevin MacLeod, incompetech.com): o crédito `Música: "<faixa>", Kevin MacLeod (incompetech.com), licença CC BY 4.0.` é obrigatório na legenda do reel, antes das hashtags. Não use música de terceiros sem licença.
+- **Música:** 12 faixas fixas da Mixkit (licença gratuita para redes sociais, sem crédito obrigatório), em rodízio próprio 01 → 12 → 01… (veja e atualize `kit/reel/rodizio.md`, que registra a faixa de cada reel para medir desempenho). Renderize o reel sem som e aplique a música com `sh kit/reel/add-musica.sh <mudo.mp4> kit/reel/musicas/<faixa>.mp3 midia/.../reel.mp4`. Não use música de outras fontes sem licença.
 - Salve como `midia/AAAA-MM-DD/<slug>/reel.mp4` + `legenda-reel.txt` e atualize `kit/reel/rodizio.md` (modelo e música).
 
 ## Stories

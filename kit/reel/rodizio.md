@@ -1,3 +1,5 @@
+> Reels suspensos desde 17/12/2026 a pedido do Pedro. Na volta, retome do modelo e da faixa indicados abaixo. Em 17/12 só saíram os reels das 07h30 e 10h30; os de 12h30, 17h30 e 20h30 foram renderizados mas não publicados.
+
 # Rodízio dos modelos de reel
 
 Ordem fixa: A → B → C → A… O próximo reel usa o modelo seguinte ao último desta lista.

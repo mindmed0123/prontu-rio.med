@@ -69,6 +69,8 @@ Horários de publicação: 07h, 10h, 12h, 17h e 20h. Distribua os 5 posts nesses
 
 ## Reels: 3 modelos fixos, em rodízio
 
+> **SUSPENSO desde 17/12/2026, a pedido do Pedro ("pode parar de postar reels, eles não estão dando certo").** Não produza nem publique reels, nem o story do reel. Cada post vira só carrossel + story do carrossel. As instruções abaixo ficam guardadas para quando o Pedro pedir a volta.
+
 Cada reel sai num de três modelos fixos, todos em 1080x1920 e renderizados com `node kit/reel/render-reel.js <html> <saida.mp4> 30`. Os modelos se intercalam na ordem A → B → C → A…, seguindo a ordem dos horários do dia, e o rodízio continua de um dia para o outro: veja em `kit/reel/rodizio.md` qual foi o modelo do último reel e comece pelo seguinte; depois de produzir, atualize o arquivo. Nunca use o mesmo modelo em dois reels seguidos.
 
 | Modelo | Visual | Gerador | Exemplo | Melhor para |
@@ -104,12 +106,12 @@ O ClickUp não é mais usado. A aprovação acontece no chat da própria tarefa 
 
 ## Publicação
 
-Para cada post aprovado, agende com `send_later` duas publicações: o carrossel no horário dele e o reel 30 minutos depois (07h30, 10h30, 12h30, 17h30, 20h30). Cada publicação é seguida do seu story.
+Para cada post aprovado, agende com `send_later` a publicação do carrossel no horário dele, seguida do story do carrossel. Reels estão suspensos (veja a seção de reels).
 
 No horário agendado do carrossel:
 1. Leia `midia/AAAA-MM-DD/<slug>/legenda.txt` (do repositório no GitHub) e monte as URLs raw das imagens, na ordem dos nomes de arquivo.
 2. Antes de publicar, confira no Windsor (`get_data`, campos `timestamp` e `media_caption`, `date_preset` `last_1dT`) que o post ainda não está no feed, para nunca publicar duas vezes.
 3. Publique com Windsor `execute_action`: connector `instagram`, account `17841417732167045`, action `create_carousel_post` (ou `create_image_post` para imagem única), params `image_urls` e `caption`.
 4. Publique o story do carrossel (`create_story` com a URL raw de `story.jpg`).
-5. No horário do reel (30 min depois), confira de novo o feed, publique `reel.mp4` com `create_video_post` (`video_url` = URL raw do GitHub, `caption` = `legenda-reel.txt`, `share_to_feed` true) e em seguida o story com `create_story` e o mesmo `video_url`.
+5. (Suspenso enquanto os reels estiverem suspensos.) No horário do reel (30 min depois), confira de novo o feed, publique `reel.mp4` com `create_video_post` (`video_url` = URL raw do GitHub, `caption` = `legenda-reel.txt`, `share_to_feed` true) e em seguida o story com `create_story` e o mesmo `video_url`.
 6. Se der certo, avise no chat com os media ids. Se der erro, mande notificação ao Pedro com o erro. Erro de permissão do Instagram significa reconectar em `onboard.windsor.ai/app/instagram` pela opção "Connect with Facebook instead", o que só o Pedro pode fazer.

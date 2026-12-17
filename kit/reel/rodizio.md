@@ -7,8 +7,13 @@ Ordem fixa: A → B → C → A… O próximo reel usa o modelo seguinte ao últ
 - 2026-12-16 12h · greve-nacional-medicos-fenam-18-12 · B
 - 2026-12-16 17h30 · aqui-tem-dose-certa-farmacia-popular · C
 - 2026-12-16 20h30 · quiz-hipercalemia-calcio-ecg · A
+- 2026-12-17 07h30 · soro-gelado-trombectomia-avc-jama · B
+- 2026-12-17 10h30 · enamed-2026-conceitos-cursos · C
+- 2026-12-17 12h30 · mpox-clado-ib-mortes-sp · A
+- 2026-12-17 17h30 · receita-com-desenhos-sus · B
+- 2026-12-17 20h30 · quiz-mpox-vacina-pos-exposicao · C
 
-Próximo: B
+Próximo: A
 
 # Rodízio das músicas (Mixkit Stock Music Free License: uso grátis em redes sociais, sem crédito obrigatório)
 
@@ -21,5 +26,10 @@ Ordem fixa: 01 → 02 → … → 12 → 01… Arquivos em `kit/reel/musicas/`. 
 - 2026-12-16 12h30 · greve · faixa antiga (Wallpaper), fora do teste
 - 2026-12-16 17h30 · aqui-tem-dose-certa-farmacia-popular · 01
 - 2026-12-16 20h30 · quiz-hipercalemia-calcio-ecg · 02
+- 2026-12-17 07h30 · soro-gelado-trombectomia-avc-jama · 03
+- 2026-12-17 10h30 · enamed-2026-conceitos-cursos · 04
+- 2026-12-17 12h30 · mpox-clado-ib-mortes-sp · 05
+- 2026-12-17 17h30 · receita-com-desenhos-sus · 06
+- 2026-12-17 20h30 · quiz-mpox-vacina-pos-exposicao · 07
 
-Próxima faixa: 03
+Próxima faixa: 08

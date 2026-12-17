@@ -1,0 +1,9 @@
+# Fontes · Resfriamento intra-arterial na trombectomia (JAMA, 11/12/2026)
+
+- Huang ZX, Zhang X, ... Nogueira RG, et al. Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial. JAMA. Publicado online em 11/12/2026. doi:10.1001/jama.2026.23982. PubMed PMID 43170720. NCT06758609.
+  Conferido no resumo (PubMed): 26 centros na China; 18 a 85 anos; ACI ou M1, até 24 h, NIHSS ≥ 6; 262 randomizados (23/01 a 11/06/2025); soro a 4 °C 350 mL (50 antes, 300 depois) n=129 vs 22-25 °C n=133; aberto com avaliação cega; mRS 0-2 em 90 dias 70/128 (54,7%) vs 53/133 (39,8%), diferença 14,8 pp (IC 95% 2,7-26,4), RR ajustado 1,36 (1,05-1,76); mRS 0-1 38,3% vs 26,3%; HIC sintomática 7,0% vs 9,0%; pneumonia 42,6% vs 37,6%; herniação 12,4% vs 12,8%; óbito 13,3% vs 18,0%; "Independent confirmation is required before clinical adoption".
+- Che R, Shi H, ... Nogueira RG, et al. Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial. JAMA. Publicado online em 11/12/2026. doi:10.1001/jama.2026.23967. PubMed PMID 43170719. NCT06485427.
+  Conferido no resumo (PubMed): 258 pacientes, 12 centros na China (03/07/2024 a 07/11/2025); 18 a 80 anos; NIHSS 6-25; 490 mL de soro a 4 °C em 3 fases (n=130) vs trombectomia isolada (n=128); avaliador cego; mRS mediano 2 vs 3, OR comum ajustado 1,16 (0,75-1,79), P = 0,51; HIC sintomática 3,1% vs 6,2%; qualquer HIC 26,9% vs 45,3%; complicações do procedimento 8,5% vs 4,7%.
+- "Sem cegar a equipe": inferido do desenho (ensaio 1 declarado aberto; FOCUS com controle sem infusão e só avaliador cego).
+
+Fotos (Pexels, licença Pexels, ilustrativas): capa 4226123; slide 1 39569318; slide 2 6010927; slide 3 5723875. Reel: as mesmas (versões h=2400).

@@ -1,0 +1,20 @@
+Prontuário que conversa entre hospital público e privado vai virar obrigação legal. O Senado aprovou o projeto que cria em lei a Rede Nacional de Dados em Saúde (RNDS), e o texto segue para sanção presidencial.
+
+O PL 6.285/2026 (substitutivo da Câmara a um projeto do Senado de 2012) torna obrigatória a interoperabilidade entre sistemas públicos e privados. Segundo a relatora em Plenário, senadora Leany Lemos (PSB-DF), foram 12 anos de tramitação.
+
+→ os dados ficam sob custódia dos sistemas de origem; o acesso exige base legal, finalidade específica e fica registrado para auditoria
+→ proíbe vender e monetizar dados pessoais da rede, reidentificar dados anonimizados e manter cópias permanentes de dados sensíveis (salvo exceção definida pelo Ministério da Saúde, com manifestação da ANPD)
+→ serviços técnicos, como processamento e anonimização, podem ser cobrados, desde que não sejam venda de dados ou do acesso a eles
+→ o paciente terá histórico de quem acessou, poderá revogar autorizações e pedir cópia integral gratuita
+→ novos sistemas já nascem interoperáveis; os atuais se adaptam aos poucos, com regras simplificadas para pequenos municípios, consultórios e pequenas empresas
+→ se sancionada, a lei vale 180 dias após publicada; o cronograma de adaptação sai em até 2 anos
+
+O que isso muda para quem prescreve: o histórico do paciente atendido em outra rede tende a chegar ao consultório, com cada acesso rastreado.
+
+Integração de dados ou risco à privacidade: o que pesa mais para você? Conte nos comentários.
+
+Link na bio.
+
+Fotos: Carlos Moura/Agência Senado (CC BY-SA 4.0); Pexels. Imagens ilustrativas.
+
+#oprontuario #rnds #saudedigital #prontuarioeletronico #lgpd #sus #politicadesaude #medicina

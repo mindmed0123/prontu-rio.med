@@ -1,0 +1,21 @@
+Em pacientes críticos com influenza, oseltamivir não reduziu a mortalidade em 90 dias. E houve um sinal de dano, que os próprios autores pedem para interpretar com cautela.
+
+Estudo em 1 minuto: o braço de antivirais do REMAP-CAP, publicado em 16/12 no Lancet, é um ensaio aberto, randomizado, em plataforma adaptativa bayesiana. Entraram pacientes a partir de 12 anos com influenza confirmada e em suporte respiratório ou cardiovascular, em 139 centros de 18 países, de março de 2020 a março de 2026.
+
+→ 442 randomizados: oseltamivir por 5 dias (162), por 10 dias (156) ou nenhum antiviral (124)
+→ morte em 90 dias: 14% sem antiviral (17 de 124), 20% com 5 dias (32 de 162) e 19% com 10 dias (30 de 155)
+→ OR ajustado mediano de 2,13 (intervalo de credibilidade de 95%, 1,03 a 4,52) com 5 dias e 2,17 (1,05 a 4,64) com 10 dias, a favor de não usar antiviral
+→ probabilidade posterior de dano de 98,0% e 98,2%; o recrutamento parou numa análise adaptativa programada
+→ sem diferença relevante nos eventos adversos atribuídos ao remédio
+
+Limites: o estudo é aberto e tem poucos eventos. Segundo especialistas ouvidos pelo Science Media Centre, entre um terço e metade dos pacientes, inclusive do grupo controle, já tinha recebido uma dose antes da randomização; cerca de 1 em 10 do grupo sem antiviral recebeu o remédio depois; metade dos pacientes estava doente havia 5 dias ou mais; e quase metade dos hospitais não aceitou o braço sem antiviral. "Precisamos entender melhor antes de tirar conclusões sobre dano", disse Anthony Gordon, do Imperial College London, um dos autores.
+
+O que o estudo não responde: se o tratamento precoce, antes da UTI, evita a forma grave. O Guia de Manejo e Tratamento de Influenza do Ministério da Saúde (2023) segue indicando oseltamivir na SRAG e na síndrome gripal com fator de risco.
+
+Na sua UTI, o oseltamivir ainda é rotina na influenza grave? Conte nos comentários.
+
+Link na bio.
+
+Fotos: Pexels. Imagens ilustrativas.
+
+#oprontuario #influenza #oseltamivir #terapiaintensiva #uti #lancet #estudoem1minuto #medicina

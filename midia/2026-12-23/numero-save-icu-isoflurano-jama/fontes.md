@@ -1,0 +1,4 @@
+# Fontes · Número do dia: SAVE-ICU (JAMA, 15/12/2026)
+
+- Jerath A, Slessarev M, Martin C et al.; SAVE-ICU Investigators and the Canadian Critical Care Trials Group. "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure: The SAVE-ICU Randomized Clinical Trial". JAMA 2026;336(23):2144-2153, 15/12/2026. DOI: https://doi.org/10.1001/jama.2026.18471 · PubMed 42872958 · NCT04415060
+  Conferido no resumo (PubMed): ensaio pragmático, aberto, de superioridade, 14 UTIs do Canadá, set/2020 a mar/2025; 786 randomizados, 780 na análise primária; 73,7% IRpA não covid; morte hospitalar 161/379 (42,5%) vs 171/390 (43,8%), RR 0,98 (0,84–1,14), P = 0,85; terapias adjuvantes 63,9% vs 55,0%; dias livres de delirium e coma −0,95 (−1,69 a −0,22); 49,9% a 55,4% do grupo inalatório com sedação venosa concomitante em qualquer dia dos primeiros 14.

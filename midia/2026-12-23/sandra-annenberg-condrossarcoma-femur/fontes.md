@@ -1,0 +1,11 @@
+# Fontes · Sandra Annenberg revela condrossarcoma no fêmur (22/12/2026)
+
+- O Liberal (conteúdo Estadão Conteúdo), "Sandra Annenberg revela diagnóstico de câncer ósseo raro; entenda", 22/12/2026, 20h51 — https://www.oliberal.com/cultura/sandra-annenberg-revela-diagnostico-de-cancer-osseo-raro-entenda-1.1206710
+  Conferido: jornalista da TV Globo e apresentadora do Globo Repórter; condrossarcoma no fêmur; achado após queda em que bateu os joelhos; cirurgia em abril de 2026; revelação em post no Instagram na terça (22/12); sem quimioterapia nem radioterapia; citação "Um daqueles chamados 'achados médicos', algo indolor que só foi detectado graças a um tombo que levei."
+- Diário do Grande ABC, "Apresentadora Sandra Annenberg revela diagnóstico de câncer raro nos ossos", 22/12/2026, 21h01 — https://dgabc.com.br/Noticia/4375958/apresentadora-sandra-annenberg-revela-diagnostico-de-cancer-raro-nos-ossos (mesmos fatos; sem terapias complementares).
+- Folha Vitória, Aline Gomes, 22/12/2026, 18h57 — https://www.folhavitoria.com.br/saude/sandra-annenberg-descobriu-cancer-osseo-apos-queda-entenda-a-doenca/ (mesmos fatos).
+- Manual MSD, versão para profissionais, "Tumores ósseos malignos primários", seção Condrossarcoma (Lukas M. Nystrom, revisado em 2025) — https://www.msdmanuals.com/pt/profissional/oncologia/tumores-dos-ossos-e-das-articula%C3%A7%C3%B5es/tumores-%C3%B3sseos-malignos-prim%C3%A1rios
+  Conferido: tumor maligno formador de cartilagem; meia-idade e idosos; pelve, escápula, fêmur e úmero; calcificações pontilhadas; baixo grau difícil de distinguir de encondroma; curetagem com adjuvante no grau 1 intramedular, ressecção ampla nos graus intermediário/alto; "a quimioterapia e radioterapia tem pouca eficácia"; cura depende do grau se não houver disseminação.
+- Não usado: grau do tumor (citado só por uma fonte); nome de médicos ou hospital (não informados); foto da jornalista (só imagens ilustrativas).
+
+Fotos (ilustrativas, sem relação com o caso): capa Pexels 4226124; slide 1 Flickr 49102452151 "Right Knee X-Ray", Caspia Jackmanson, licença 4 (CC BY 2.0) — https://www.flickr.com/photos/djackmanson/49102452151/ ; slide 2 "X-ray of a normal knee by lateral projection.jpg", Mikael Häggström, Commons, CC0 — https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg ; slide 3 Pexels 3259624.

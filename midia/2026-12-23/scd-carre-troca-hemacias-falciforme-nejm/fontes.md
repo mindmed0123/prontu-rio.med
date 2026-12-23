@@ -1,0 +1,7 @@
+# Fontes · SCD-CARRE (NEJM, 12/12/2026)
+
+- Gladwin MT, Brooks MM, Campbell-Lee S et al., SCD-CARRE Investigators. "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease". N Engl J Med, publicado em 12/12/2026. DOI: https://doi.org/10.1056/NEJMoa2606549 · PubMed 43183201 · NCT04084080
+  Conferido no resumo (PubMed): 173 randomizados; troca de hemácias mensal + cuidado padrão vs cuidado padrão, 13 meses; desfecho primário = taxa anualizada de visitas clínicas de emergência (não eletivas a hospital, PS ou centro de infusão) relacionadas à doença ou morte: 2,09 vs 3,45; RR 0,66 (IC 95% 0,44–1,00; P = 0,049); Hb mediana 9,3 vs 8,0 g/dL e Hb anormal 22% vs 68% (meses 4 a 12); DOOR OR 0,49 (0,28–0,87); financiamento NHLBI. Afiliações: EUA, França (Henri Mondor, Bicêtre) e Brasil (Luiz Amorim, Hemorio).
+- Não usado: número de centros, mortes por braço e aloimunização (só em resumo secundário, não confirmados no artigo); desenho aberto/cego (não informado no resumo).
+
+Fotos: capa "Blood film of Hemoglobin SC disease.jpg" (Spicy, Commons, CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Blood_film_of_Hemoglobin_SC_disease.jpg ; slide 1 "Apheresis of donated platelets 2 units in Australia 2020.jpg" (Tony Hobbs, Commons, CC BY-SA 4.0; recorte só da máquina, aférese de plaquetas, ilustrativa) — https://commons.wikimedia.org/wiki/File:Apheresis_of_donated_platelets_2_units_in_Australia_2020.jpg ; slide 2 "Tri-border blood donors save lives (7098722).jpg" (domínio público) ; slide 3 Pexels 6622519 (ilustrativa).

@@ -1,0 +1,11 @@
+# Fontes · Pembrolizumabe: acordo do Ministério da Saúde com a MSD
+
+- Agência Gov (via Ministério da Saúde), "Negociação do Ministério da Saúde amplia uso de terapia inovadora contra o câncer no SUS", 23/12/2026, 16h43 — https://agenciagov.ebc.com.br/noticias/202612/negociacao-do-ministerio-da-saude-reduz-preco-do-pembrolizumabe-para-tratamento-de-cancer-no-sus
+  Conferido: Padilha assinou na quarta (23/12) a conclusão da primeira negociação do Comitê de Negociação de Preços (instituído em julho de 2026); "desconto silenciado"; TCU terá acesso; frasco a R$ 15 mil em média no privado; mais de R$ 530 mil por paciente por ano; novas indicações pulmão, mama, colo do útero e esôfago; até 18 mil pessoas nos três primeiros anos; hoje incorporado na primeira linha do melanoma avançado não cirúrgico ou metastático; depende de avaliação final da Conitec.
+- CartaCapital (Agência Brasil), "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS", 23/12/2026, 17h48 — https://www.cartacapital.com.br/politica/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus/
+  Conferido: primeiro semestre de 2027; cerca de 10 mil pacientes; reunião extraordinária da Conitec prevista para janeiro; contratação direta e compra centralizada se aprovado; cerca de R$ 125 milhões/ano em judicialização.
+- O Globo, reproduzido por Tribuna do Sertão, "Acordo para compra de medicamento contra o câncer pode beneficiar 10 mil pacientes", 23/12/2026 — https://www.tribunadosertao.com.br/vida-e-saude/2026/12/23/1051994-acordo-para-compra-de-medicamento-contra-o-cancer-pode-beneficiar-10-mil-pacientes
+  Conferido: citação "Tudo o que é utilizado hoje do pembro é demanda judicial"; incorporado em 2020 para melanoma avançado.
+- Divergências: 18 mil (Agência Gov, em três anos) x 10 mil (Padilha, em entrevista); O Globo cita "mama triplo-negativo", a Agência Gov só "mama" (a legenda usa "mama"). Não usado: número de países da OCDE (25 ou 55, conforme a fonte).
+
+Fotos: capa "Alexandre Padilha 2014.jpg", Wikimedia Commons, CC0 (arquivo de 2014); slide 2 Flickr 54298074867 "Entrevistas - Ministro Alexandre Padilha", Agência Senado, licença 4 (CC BY 2.0) — https://www.flickr.com/photos/agenciasenado/54298074867/ ; slides 1 e 3 Pexels 6436266 e 5922094 (ilustrativas).

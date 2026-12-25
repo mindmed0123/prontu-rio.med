@@ -1,0 +1,14 @@
+192: é quantos jovens de alto risco precisariam usar estatina de forma contínua por cinco anos para evitar um AVC, infarto ou insuficiência cardíaca, pela conta do O Prontuário com o estudo de Hong Kong publicado em 22/12 no Annals of Internal Medicine.
+
+→ redução absoluta de 0,52 ponto percentual em 5 anos (RR 0,74), em adultos de 18 a 39 anos com alto risco cardiovascular
+→ NNT = 1 ÷ 0,0052 ≈ 192
+→ pelo IC 95% da redução absoluta (0,05 a 1,00 ponto), o NNT vai de 100 a 2.000: a estimativa é imprecisa
+→ miopatia: +0,44 ponto, sem significância (IC -0,13 a 1,46)
+
+Limites: emulação de ensaio com prontuários, não ensaio randomizado; pode haver confusão residual. O NNT é cálculo nosso, não dos autores.
+
+Mais cedo, às 17h, contamos o estudo inteiro em carrossel. Para você, 192 em cinco anos justifica começar? Conte nos comentários.
+
+Link na bio.
+
+#oprontuario #numerododia #cardiologia #estatinas #nnt #prevencao #medicina

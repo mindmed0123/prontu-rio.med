@@ -1,0 +1,5 @@
+# Fontes · Decitabina + dexametasona na PTI recém-diagnosticada
+
+- Li Y, Mao J, Zhou H et al. "Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial." JAMA Intern Med, publicado em 21/12/2026. doi:10.1001/jamainternmed.2026.6666 — https://doi.org/10.1001/jamainternmed.2026.6666 (PMID 43222217, via PubMed). Lido no resumo: fase 3, aberto, 19 centros terciários; 132 randomizados, 127 na mITT (5 não iniciaram por lockdown de covid); decitabina 3,5 mg/m² IV 4 dias por ciclo, 3 ciclos + dexametasona 40 mg 4 dias vs dexametasona; resposta sustentada na semana 24: 43/63 (68,3%) vs 25/64 (39,1%), diferença 29,2 pp (IC 95% 12,6-45,8; P = .001); semana 48: 55,6% vs 34,4% (diferença 21,2 pp, IC 4,3-38,1); eventos adversos grau 1-2, transitórios; GI 15,9% vs 12,5%.
+- Ressalvas: "sem comparação com rituximabe ou agonistas de TPO" é leitura do O Prontuário sobre o desenho (comparador foi só dexametasona).
+- Fotos (Pexels, ilustrativas): capa 4033148; slides 6622519, 3825529, 3873146.

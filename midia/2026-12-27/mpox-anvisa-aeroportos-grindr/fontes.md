@@ -1,0 +1,5 @@
+# Fontes · Mpox: Ministério articula ações com Anvisa, aeroportos e Grindr
+
+- Ministério da Saúde, "Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros para reforçar prevenção à mpox", 24/12/2026 13h55 — https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox . Lido: reuniões em 23/12 com eventos, bares e vigilâncias; nota informativa da Anvisa para saunas, hotéis e espaços de socialização; mensagens em aeroportos; parceria com Grindr em 22/12 (mensagens curtas, por cidades e regiões, maiores de 18 anos, primeira nas festas); 400 mil fôlderes; citação de Franklin Félix (assessor especial) sobre HIV, PrEP e PEP.
+- Ressalvas: release de 24/12 (pouco além da janela de 48 h, escolhido por falta de pauta de mercado mais recente no feriado). Mpox já apareceu no feed em 17/12 (morte em SP e quiz); este post trata da estratégia de prevenção, não da doença. Não cita números de casos porque o release não os traz.
+- Fotos (Pexels, ilustrativas): capa 5207020; slides 4031818, 7723510, 6823562.

@@ -1,0 +1,7 @@
+# Fontes · Mais Médicos prorroga inscrições do 46º ciclo até 8/1
+
+- Ministério da Saúde, "Cronograma do edital de médicos – 46º ciclo – retificado 24/12/2026" (PDF) — https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-sgtes-no-33-2026-pmmb/cronograma-retificado-46deg-ciclo.pdf . Lido: inscrição de 17/12/2026 a 26/12/2026 alterada para 08/01/2027; até 2 municípios; pontuação do barema 04/01 → 13/01/2027; recurso 05-06/01 → 14-15/01/2027; resultado final da 1ª chamada 04/02 → 05/02/2027; "A inscrição só estará completa ao indicar o município".
+- Ministério da Saúde, "Mais Médicos abre inscrições até 26 de dezembro para cerca de 700 vagas em 588 municípios do país", 17/12/2026 — https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-abre-inscricoes-ate-26-de-dezembro-para-cerca-de-700-vagas-em-588-municipios-do-pais . Lido: cerca de 700 vagas, 588 municípios, 19 DSEIs, três perfis.
+- Página do Edital nº 33/2026 — https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-sgtes-no-33-2026-pmmb
+- Ressalvas: a abertura do 46º ciclo já foi post em 18/12; este é a atualização do prazo. A bolsa (R$ 14.121,63, citada pelo Agora RN) ficou de fora por não constar nas fontes oficiais lidas. A prorrogação foi publicada em 24/12, pouco além da janela de 48 h.
+- Fotos (Pexels, ilustrativas): capa 5452201; slides 7579823, 7659573, 8460100.

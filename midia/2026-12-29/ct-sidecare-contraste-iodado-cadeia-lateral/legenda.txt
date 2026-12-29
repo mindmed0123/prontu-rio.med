@@ -1,0 +1,20 @@
+Paciente com reação prévia a contraste iodado: trocar por um agente com cadeia lateral diferente reduziu à metade a chance de nova reação aguda, mesmo com pré-medicação.
+
+O estudo em 1 minuto (JAMA Internal Medicine, 28/12):
+→ ensaio CT-SIDECARE, pragmático, duplo-cego, em um centro terciário de Seul, de julho de 2024 a março de 2026
+→ 1.106 adultos ambulatoriais com reação aguda prévia a contraste iodado (92% leve, 8% moderada), que fariam TC com contraste
+→ sorteio entre um contraste com cadeia lateral N-(2,3-di-hidroxipropil) carbamoil (DHPC) diferente ou igual à do agente da reação; todos com pré-medicação
+→ reação aguda recorrente: 7,4% com cadeia diferente contra 15,2% com cadeia igual (RR 0,49; IC 95%, 0,34 a 0,70)
+→ em quem teve reação moderada antes: 2,7% contra 26,9% (RR 0,10)
+→ reações moderadas a graves: 0,5% contra 1,1%, sem diferença; as 4 reações graves foram no grupo da mesma cadeia lateral
+→ reações tardias em 7 dias: 6,2% contra 8,4%, sem diferença
+
+Limites: um único centro na Coreia, quase todas as reações prévias eram leves e não houve pacientes com reação grave anterior.
+
+No seu serviço, a escolha do contraste alternativo leva em conta a cadeia lateral? Conte nos comentários.
+
+Link na bio.
+
+Referência: Suh CH et al., JAMA Intern Med 2026 (doi:10.1001/jamainternmed.2026.6676), via PubMed. Fotos: Pexels, ilustrativas.
+
+#oprontuario #estudoem1minuto #radiologia #contrasteiodado #alergia #tomografia #jama #medicina

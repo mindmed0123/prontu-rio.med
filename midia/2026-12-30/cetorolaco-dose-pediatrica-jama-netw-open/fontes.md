@@ -1,0 +1,5 @@
+# Fontes · Cetorolaco IV em dose baixa vs padrão na dor aguda pediátrica
+
+- Eltorki M, Ali S, Beattie K et al. "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial." JAMA Netw Open 2026;9(12):e2650730. doi:10.1001/jamanetworkopen.2026.50730 (PMID 43253169, via PubMed; entrada no PubMed nesta semana). Lido no resumo: duplo-dummy, cego, não inferioridade; PS pediátrico canadense; mai/2023 a abr/2025; 6-17 anos, dor ≤ 30 dias, vNRS ≥ 5, acesso venoso; 1:1:1 0,50 mg/kg (máx. 30), 0,50 mg/kg (máx. 10), 0,25 mg/kg (máx. 30); 180 crianças (59/61/60); idade mediana 14, 61,7% meninas, vNRS basal 7,2; vNRS 60 min 4,0 / 4,8 / 4,3; diferenças ajustadas 0,79 (IC −0,13 a 1,72) e 0,25 (IC −0,67 a 1,18); margem 1,0; redução ≥ 2: 78,0% / 67,2% / 71,7%; EA relacionados 6,8% / 0% / 16,7%, nenhum grave; NCT05641363.
+- Ressalvas: só o resumo foi lido; as limitações citadas no post (centro único, amostra, desfecho de 60 min) são leitura do desenho, não frase dos autores.
+- Fotos (Pexels, ilustrativas, sem crianças): capa 6823562; slides 3934615, 6129507, 5049242.

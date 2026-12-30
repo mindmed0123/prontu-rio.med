@@ -1,0 +1,9 @@
+# Fontes · Anvisa registra insulina semanal efsitora alfa (Onswick)
+
+- Agência Brasil, "Anvisa aprova registro de insulina de aplicação semanal", 28/12/2026 — https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal . Lido: Onswick, insulina de ação prolongada, uma vez por semana, subcutânea; "indicada para o tratamento de adultos com diabetes tipo 2"; Resolução RE nº 5.004, de 22/12/2026, publicada no DOU de segunda (28). Sem preço, SUS ou dados de estudos.
+- Metrópoles, 29/12/2026 10h21 — https://www.metropoles.com/saude/anvisa-aprova-registro-de-novo-tipo-de-insulina-saiba-como-ela-age . Lido: nome genérico "insulina alfaefsitora"; mecanismo (molécula maior, ligação a proteína, menor afinidade pelo receptor).
+- DOU, RE 5.004/2026 — https://www.in.gov.br/web/dou/-/resolucao-re-n-5.004-de-22-de-dezembro-de-2026-752680049 (não aberta nesta execução: acesso bloqueado). **Conferir antes de publicar, se possível.**
+- QWINT-2: Wysham C et al. N Engl J Med 2024;391:2201-2211. doi:10.1056/NEJMoa2403953 (PMID 39254740, via PubMed). 928 participantes; HbA1c 8,21→6,97% (−1,26) vs 8,24→7,05% (−1,17); diferença −0,09 (IC −0,22 a 0,04); hipoglicemia 0,58 vs 0,45 evento/participante-ano (RR 1,30; IC 0,94-1,78); nenhuma grave com efsitora, 6 com degludeca; aberto; financiado pela Eli Lilly.
+- QWINT-1: Rosenstock J et al. N Engl J Med 2025;393:325-335. doi:10.1056/NEJMoa2502796 (PMID 40548694, via PubMed). 795 participantes; doses fixas 100/150/250/400 U/semana; HbA1c −1,19 vs −1,16 (diferença −0,03; IC −0,18 a 0,12); hipoglicemia 0,50 vs 0,88 (RR 0,57; IC 0,39-0,84); mediana de 2 vs 8 ajustes de dose; financiado pela Eli Lilly.
+- Ressalva: a fabricante no Brasil não aparece nas matérias lidas; o post só diz que os ensaios foram financiados pela Eli Lilly.
+- Fotos (Pexels, ilustrativas): capa 7653660; slides 7653662, 7653661, 3825529.

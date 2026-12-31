@@ -1,0 +1,7 @@
+# Fontes · ANS inclui rituximabe no rol para síndrome nefrótica em menores de 18 anos (RN 686)
+
+- Atlas Público, "ANS inclui rituximabe na cobertura obrigatória dos planos para síndrome nefrótica primária em menores de 18 anos", 31/12/2026 03h42 — https://atlaspublico.com.br/noticias/ans-inclui-rituximabe-na-cobertura-obrigatoria-dos-planos-116388 . Lido: RN ANS nº 686, de 29/12/2026, publicada no DOU de 31/12/2026; altera Anexo II da RN 465/2021 e a DUT 65 (subitem 65.25); Grupo I: menor de 18 anos com SN de recaída frequente e toxicidade ao corticoide, ou corticodependente; Grupo II exclui SN congênita; vigência 4/1/2027.
+- DOU, RN 686/2026 — https://www.in.gov.br/web/dou/-/resolucao-normativa-ans-n-686-de-29-de-dezembro-de-2026-753633409 (não aberto nesta execução: acesso recusado). **Conferir no DOU antes de publicar.**
+- Conitec, Relatório para a Sociedade nº 558 (set/2025) — https://www.gov.br/conitec/pt-br/midias/relatorios/2025/sociedade/relatorio-para-a-sociedade-com-decisao-final-no-558/@@display-file/file . Lido: incorporação do rituximabe ao SUS para crianças e adolescentes com SN primária corticodependente e recaída frequente, Portaria SECTICS/MS nº 77/2025.
+- Ressalva: a fonte da notícia é um agregador de atos do DOU, não veículo da lista do manual; o texto oficial não foi lido.
+- Fotos (Pexels, ilustrativas, sem crianças): capa 6129691; slides 6129233, 3845126, 10292619.

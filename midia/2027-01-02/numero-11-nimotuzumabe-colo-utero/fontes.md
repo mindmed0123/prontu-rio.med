@@ -1,0 +1,4 @@
+# Fontes · Número do dia: 11 (nimotuzumabe no câncer de colo do útero)
+
+- Jiang P et al. "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial." JAMA Netw Open, dez/2026. doi:10.1001/jamanetworkopen.2026.50258. PMID 43231484 (resumo lido via PubMed). Números: 286 mulheres (142 vs 144), 28 centros na China, jan/2021–mar/2022; cisplatina 40 mg/m² semanal + RT externa e braquiterapia ± nimotuzumabe 400 mg semanal × 6; SLP 3 anos 87,0% vs 76,3% (HR 0,54; IC 0,30–0,97; P = 0,04); "Eleven control-group events were based on subsequent-treatment dates without supporting progression records"; censura condicional HR 0,87 (0,45–1,66; P = 0,66); SG 11 vs 10 mortes (HR 1,03; 0,44–2,44); resposta 90,1% vs 81,3%; estudo aberto. NCT04678791.
+- Sem fotos (post tipográfico).

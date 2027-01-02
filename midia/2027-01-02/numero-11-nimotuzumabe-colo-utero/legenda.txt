@@ -1,0 +1,18 @@
+Número do dia: 11. Foram os eventos de progressão do grupo controle registrados pela data do tratamento seguinte, sem documentação da progressão, num ensaio de fase 3 publicado em dezembro no JAMA Network Open. Eles mudaram a leitura do estudo.
+
+→ 286 mulheres com carcinoma escamoso de colo do útero localmente avançado, em 28 centros na China
+→ quimiorradioterapia com cisplatina semanal, com ou sem nimotuzumabe (anti-EGFR) 400 mg semanal por 6 semanas
+→ com os dados como enviados: sobrevida livre de progressão em 3 anos de 87,0% contra 76,3% (HR 0,54; IC 95%, 0,30 a 0,97; p = 0,04)
+→ censurando os 11 eventos sem registro de progressão: HR 0,87 (IC 95%, 0,45 a 1,66; p = 0,66)
+→ sobrevida global: 11 contra 10 mortes (HR 1,03)
+→ resposta objetiva: 90,1% contra 81,3%
+
+Os próprios autores concluem que a vantagem aparente é sensível à forma de contar os desfechos e pedem verificação dos registros antes de conclusões definitivas. Estudo aberto.
+
+Referência: Jiang P et al., JAMA Netw Open 2026 (doi:10.1001/jamanetworkopen.2026.50258), via PubMed. Conteúdo educativo para profissionais de saúde.
+
+Quando você lê um ensaio, confere como a progressão foi definida? Conte nos comentários.
+
+Link na bio.
+
+#oprontuario #numerododia #oncologia #cancerdecolodoutero #medicinabaseadaemevidencias #jama #medicina
